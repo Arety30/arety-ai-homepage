@@ -2,7 +2,7 @@
 
 A responsive, white-background landing page concept for Arety AI. It introduces the personal AI service, its use cases, request process, on-device/offline positioning, device options, FAQs, and calls to action.
 
-The homepage also includes an interactive three-step Android setup walkthrough. Visitors can click each step or use the Next step control; the interface includes lightweight motion and respects reduced-motion preferences. The illustration is explicitly labeled as a guide, not a screenshot of the app.
+The page includes an interactive three-step Android setup walkthrough and a polished AI chat app design concept. Visitors can switch between stages; the preview uses lightweight motion and respects reduced-motion preferences. It is clearly labeled as a concept—not a screenshot or rebuild of the installed APK.
 
 ## Review
 
@@ -18,5 +18,5 @@ Then visit <http://localhost:8000>.
 
 - This is a review draft and is not deployed to `finetune.arety.cloud`.
 - Request and download calls to action currently link to the existing site: `https://finetune.arety.cloud/` and `https://finetune.arety.cloud/downloads`.
-- Product claims and the illustrated setup sequence are grounded in the current homepage and Downloads-page instructions.
-- The guide illustration is not a recording of the installed Android app UI.
+- The current Downloads page lists the Android app. Check availability before implying support for other platforms.
+- The app concept is a visual direction for review; the downloadable APK is a compiled Thunkable application, and no editable app source/build project is included in this repository.
